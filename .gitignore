@@ -1,0 +1,5 @@
+*.md
+!README.md
+*.smd
+*.bin
+.DS_Store

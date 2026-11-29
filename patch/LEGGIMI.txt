@@ -1,0 +1,70 @@
+==========================================================================
+ NADIA - IL MISTERO DELLA PIETRA AZZURRA
+ Traduzione italiana di "Fushigi no Umi no Nadia" (Mega Drive, Namcot 1991)
+ Versione 1.0 - 2026
+==========================================================================
+
+ (C)2026 Italian Patch: Segata Kenshiro
+
+
+COSA SERVE
+----------
+La ROM giapponese originale, versione No-Intro:
+
+  Fushigi no Umi no Nadia (Japan).md
+  Dimensione  1.048.576 byte (1 MB)
+  CRC32       4762062A
+  MD5         72A68C9A735CE36A83A74E5B3C33554C
+  SHA-1       BBCD26D5D1F1422051467AACAA835E1F38383F64
+
+Se la tua copia è in formato .smd (interleaved, con intestazione da 512 byte),
+convertila prima in .bin/.md con un programma apposito: le impronte devono
+coincidere con quelle qui sopra.
+
+La patch va applicata alla ROM giapponese originale, NON a una ROM già modificata.
+
+
+COME APPLICARE LA PATCH
+-----------------------
+Applica il file
+  "Fushigi no Umi no Nadia (Japan) [Italian Translation Patch v1.0 Segata Kenshiro].ips"
+con un qualunque programma per patch IPS: Rom Patcher JS (dal browser), Floating IPS,
+Lunar IPS.
+
+Il risultato è una ROM da 2 MB:
+
+  Dimensione  2.097.152 byte (2 MB)
+  CRC32       42295B9E
+  MD5         2A1BA9E603A5032DCB6042728E960818
+  SHA-1       AEC2489B62D9B7DF44B8507C1C9818A44D37B2A9
+
+Il codice di controllo nell'intestazione non torna già nella cartuccia originale:
+è normale, il gioco non lo verifica.
+
+
+COSA È TRADOTTO
+---------------
+- Tutti i dialoghi (oltre 2.800 frasi), tradotti da zero direttamente dal
+  giapponese e riletti a confronto con il testo originale.
+- Presentazione: "Liberamente tratto da Ventimila leghe sotto i mari", la
+  pergamena, la didascalia "1889 Parigi" e il testo della sigla "Blue Water".
+- Nuova schermata del titolo: "NADIA - Il Mistero della Pietra Azzurra".
+- Menu del titolo, menu dei comandi, oggetti, luoghi, messaggi di sistema,
+  menu dei suoni con i titoli dei brani.
+- Font con lettere minuscole e accentate.
+- Finestre dei comandi e degli oggetti allargate per le parole italiane.
+
+
+LA PASSWORD
+-----------
+La griglia della password usa lettere, cifre e segni al posto degli hiragana.
+Quando il gioco ti comunica una password, cerca gli stessi simboli nella griglia.
+Alcune caselle hanno un piccolo segno sopra il simbolo (il "dakuten"): sono
+caratteri diversi da quelli senza segno, scegli esattamente quello mostrato.
+
+
+NOTE
+----
+La patch è un lavoro amatoriale e gratuito, non affiliato a Namco, NHK o agli
+altri detentori dei diritti. Non contiene la ROM del gioco, che va dumpata
+legalmente dalla propria cartuccia originale.
